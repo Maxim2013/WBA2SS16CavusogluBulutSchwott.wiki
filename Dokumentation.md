@@ -7,7 +7,7 @@
 
 
 #Inhaltsverzeichnis
- 1.   [Idee](#1-Idee-)  
+ 1.   [Allgemein](#1-Allgemein-)  
  1.   [Stakeholder](#2-Stakeholder-)  
  1.   [Kommunikationsparadigmen](#3-Kommunikationsparadigmen-)  
  1.   [Synchrone Kommunikation](#4-Synchrone Kommunikation-)  
@@ -22,6 +22,9 @@
  1.   [Fazit](#13-Fazit-)  
  1.   [Arbeitsmatrix](#1-Arbeitsmatrix-)  
  1.   [Quelllen](#1-Quellen-)  
+
+<a id="Allgemein" />
+###1.  Allgemein [↑](#Inhaltsverzeichnis)
 
 
 
