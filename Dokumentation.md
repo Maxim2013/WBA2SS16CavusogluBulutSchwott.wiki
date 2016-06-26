@@ -170,3 +170,26 @@ DELETE:   Löschen von Ressourcen
 
 
 
+<a id="Funktionalität" />
+###8.  Funktionalität [↑](#8-Funktionalität)
+
+Die Architektur des MI-Verleih Systems basiert auf dem Framework Node.js. Dieses Framework ermöglicht externe Module zu installieren. Die Module können mit dem integrierten Paketmanager „NPM“ erweitert werden und werden über eine externe JavaScript Datei eingebunden. Zum Einsatz kommen externe Module wie express und REDIS. Die Daten, wie die registrierten User und die Ausleihliste werden in einer Datenbank REDIS gespeichert. 
+
+
+
+<a id="Prototyp" />
+###9.  Prototyp [↑](#9-Prototyp)
+
+
+<a id="Synchrone Kommunikation" />
+###10.  Synchrone Kommunikation [↑](#10-Synchrone Kommunikation)
+
+
+Die synchrone Kommunikation wird hier bei der Auswahl des gewünschten Equipments und der direkt darauffolgenden Ausleihe angewendet. Der Dienstnutzer wählt das gewünschte Equipment aus, bekommt Informationen über dieses Equipment und nachdem betätigen des Ausleihen-Buttons wird direkt im Anschluss darauf eine Bestätigungsmail gesendet. Der Dienstnutzer wartet also bis die Kommunikation abgeschlossen ist.
+
+
+<a id="Asynchrone Kommunikation" />
+###11.  Asynchrone Kommunikation [↑](#11-Asynchrone Kommunikation)
+
+
+Die asynchrone Kommunikation wird hier bei der späteren Information per Nachricht angewendet. Ist das gewünschte Equipment nicht zu diesem Zeitpunkt vorhanden, also bereits ausgeliehen, bekommt der Dienstnutzer eine Nachricht sobald dieses Equipment wieder ausleihbar ist. Der Dienstnutzer wartet also auf die Antwort, somit ist die Kommunikation zeitlich versetzt.
