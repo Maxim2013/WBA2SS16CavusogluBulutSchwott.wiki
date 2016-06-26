@@ -25,14 +25,14 @@
  1.   [Quelllen](#16-Quellen-)  
 
 <a id="Einleitung" />
-###1.  Einleitung [↑](#1-Einleitung)
+###1.  Einleitung [↑](#1-Inhaltsverzeichnis)
 
 Diese Dokumentation beinhaltet eine detaillierte Beschreibung der praktischen Umsetzung eines verteilten Systems, das im Rahmen des Moduls “Web-basierte Anwendungen 2” entwickelt wird. Zunächst wird die Aufgabenstellung erläutert. Es werden Szenarien und Use-Cases beschrieben. Die Ressourcen werden mit ihrer Semantik und Methoden angegeben und spezifiziert. Dann wird das Arbeitsergebnis ausführlich dokumentiert. Anschließend wird eine Reflexion des Erreichens und des Nicht-Erreichens in einem Fazit beschrieben. 
 
 
 
 <a id="Aufgabenstellung" />
-###1.  Aufgabenstellung [↑](#2-Aufgabenstellung)
+###2.  Aufgabenstellung [↑](#2-Aufgabenstellung)
 
 
 <a id="Ressourcen" />
